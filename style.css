@@ -46,3 +46,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;background:#061118}
 footer p{margin:5px 0}
 @media(max-width:900px){.split,.intro{grid-template-columns:1fr}.split{gap:35px}h1{font-size:clamp(38px,10vw,72px)}}
 @media(max-width:650px){.gallery{grid-template-columns:1fr}.bar{height:60px}.brand{font-size:13px;gap:6px}.brand svg{width:24px}nav{font-size:12px}body{font-size:15px}.cta{justify-content:center;width:100%;padding:12px}.notice,pre{padding:14px}pre{font-size:13px}}
+.series-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.series-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px;border:1px solid var(--line,#354656);background:#ffffff04;text-decoration:none;font:bold 18px/1.5 Arial,sans-serif}
+.series-links a:hover,.series-links a:focus-visible{border-color:var(--accent,#ffbb54);background:#ffffff0a}
+.series-links span{font-size:24px;line-height:1}
